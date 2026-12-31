@@ -1,0 +1,20 @@
+{
+  "name": "mochi-soda-bay",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "麻薯向前冲 · 苏打湾 16 猫水上大冲关",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "test": "node --test test/race.test.cjs"
+  },
+  "devDependencies": {
+    "@jitl/quickjs-singlefile-cjs-release-sync": "0.32.0",
+    "quickjs-emscripten-core": "0.32.0",
+    "esbuild": "0.25.2",
+    "three": "0.170.0"
+  }
+}
